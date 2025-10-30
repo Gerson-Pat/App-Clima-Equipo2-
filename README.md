@@ -1,21 +1,21 @@
-# 🌤️ App Clima - Equipo 2
+#  App Clima - Equipo 2
 
-## 📋 Descripción
+##  Descripción
 Aplicación web meteorológica desarrollada con React que muestra condiciones climáticas actuales y pronósticos para ciudades mexicanas.
 
-## 🚀 Características
+##  Características
 - Interfaz moderna y responsive
 - Información detallada del clima
 - Diseño accesible y UX optimizada
 - Compatible con dispositivos móviles
 
-## 🛠️ Tecnologías Utilizadas
+##  Tecnologías Utilizadas
 - React 18
 - CSS3
 - HTML5
 - Create React App
 
-## 📦 Instalación
+## Instalación
 ```bash
 npm install
 npm start
