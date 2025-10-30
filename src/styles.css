@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%);
+    color: #333;
+    line-height: 1.6;
+    min-height: 100vh;
+    padding: 40px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    color: white;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+header h2 {
+    font-size: 1.5rem;
+    opacity: 0.9;
+    font-weight: 400;
+}
+
+header form {
+    margin-top: 20px;
+}
+
+header input[type="text"] {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 25px;
+    width: 250px;
+    font-size: 1rem;
+    margin-right: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header input[type="submit"] {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    background-color: #2d3436;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+header input[type="submit"]:hover {
+    background-color: #0984e3;
+}
+
+.grid-ciudades {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.ciudad-card {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.ciudad-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.ciudad-card h3 {
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+    color: #2d3436;
+}
+
+.ciudad-card p {
+    color: #636e72;
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+
+.separador {
+    height: 1px;
+    background: #eee;
+    margin: 20px 0;
+}
+
+.clima-principal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.temperatura-grande {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #0984e3;
+}
+
+.estado-destacado {
+    font-size: 1.4rem;
+    color: #636e72;
+    font-weight: 500;
+}
+
+.pronostico-dias {
+    display: flex;
+    justify-content: space-between;
+}
+
+.pronostico-dias span {
+    text-align: center;
+    padding: 12px 8px;
+    border-radius: 10px;
+    background: #f8f9fa;
+    flex: 1;
+    margin: 0 5px;
+    font-weight: 500;
+    transition: background 0.3s;
+}
+
+.pronostico-dias span:hover {
+    background: #e9ecef;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    color: white;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+    .grid-ciudades {
+        grid-template-columns: 1fr;
+    }
+    
+    body {
+        padding: 20px;
+    }
+    
+    header input[type="text"] {
+        width: 200px;
+    }
+}
